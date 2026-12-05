@@ -3,43 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallery — Cultural Section</title>
-  <meta name="description" content="Photos from Cultural Section events — the stage, backstage and everything in between.">
+  <title>Gallery · Cultural Section — IIT Patna Hybrid Cultural Club</title>
+  <meta name="description" content="Event photographs and memories from IIT Patna's Cultural Section Club.">
+  <meta property="og:title" content="Gallery · Cultural Section — IIT Patna">
+  <meta property="og:description" content="Browse moments from IIT Patna Cultural Section events and campus immersions.">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#C1112F">
   <link rel="icon" href="/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..900&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body data-page="gallery">
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <section class="hero compact">
+  <div class="nav-shell">
+    <div class="wrap">
+      <header class="nav" data-nav></header>
+    </div>
+  </div>
   <div class="wrap">
-    <header class="nav" data-nav></header>
-    <h1 class="page-title display"><span class="hash">#</span>Gallery</h1>
+    <span class="page-kicker">Event Archive</span>
+    <h1 class="page-title display">Moments &amp; Gallery</h1>
+    <p class="page-lead">Filter by event, hover to preview, and click any photograph to open it in full-screen view.</p>
   </div>
 </section>
 
-<main>
+<main id="main">
   <section class="sec">
     <div class="wrap">
-      <div class="gallery" id="gallery-grid"><p class="empty">Loading…</p></div>
+      <div class="filter-bar filters-gap" id="gallery-filters" role="group" aria-label="Filter photos by event"></div>
+      <div class="gallery" id="gallery-grid">
+        <div class="skel-card tall"></div><div class="skel-card tall"></div><div class="skel-card tall"></div>
+      </div>
     </div>
   </section>
-  <section class="sec" id="forms" aria-labelledby="forms-title">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <h2 class="sec-title display" id="forms-title"><span class="hash">#</span>Forms</h2>
-        <p class="sec-note">Sign-ups, auditions and event registrations. Each one opens on its own page.</p>
-      </div>
-      <div class="form-cards" id="form-cards"><p class="empty">Loading…</p></div>
-    </div>
-  </section></main>
+</main>
 
 <footer class="foot" data-foot></footer>
 
+<script src="/core.js"></script>
 <script src="/site.js"></script>
-<script>loadSite();</script>
 </body>
 </html>
